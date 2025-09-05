@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Value Scout - All Featured Deals</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        /* --- Modern Design System & Speed Optimizations --- */
+        :root {
+            --primary-color: #00A878; /* Vibrant, trustworthy green */
+            --primary-hover-color: #007A58;
+            --secondary-color: #2c3e50; /* Dark blue for text */
+            --bg-color: #F8F9FA;
+            --card-bg-color: #FFFFFF;
+            --shadow-light: rgba(0, 0, 0, 0.05);
+            --shadow-medium: rgba(0, 0, 0, 0.1);
+        }
+
+        /* --- Global Reset & Base Styles --- */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--secondary-color);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        /* --- Main Page Container --- */
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 25px 15px;
+        }
+
+        /* --- Header: Logo, Brand, and Description --- */
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .logo-image {
+            width: 120px;
+            height: 120px;
+            margin-bottom: 10px;
+            filter: drop-shadow(0 2px 4px var(--shadow-light));
+        }
+
+        .brand-name {
+            font-size: 2.5rem;
+            font-weight: 700;
+        }
+        
+        .description {
+            font-size: 1.2rem; /* Larger font size */
+            font-weight: 600; /* Bolder */
+            max-width: 700px;
+            margin: 15px auto 0;
+            color: #444;
+            line-height: 1.7;
+        }
+
+        /* --- Product Grid: Mobile-First, Highly Optimized --- */
+        .product-grid {
+            display: grid;
+            /* Mobile: 2 columns */
+            grid-template-columns: repeat(2, 1fr); 
+            gap: 15px;
+        }
+
+        /* Desktop: 4 columns */
+        @media (min-width: 768px) {
+            .product-grid {
+                grid-template-columns: repeat(4, 1fr);
+                gap: 25px;
+            }
+        }
+        
+        /* Large Desktop: 5 columns */
+        @media (min-width: 1200px) {
+            .product-grid {
+                grid-template-columns: repeat(5, 1fr);
+            }
+        }
+
+        /* --- Product Card: Compact & Efficient --- */
+        .product-card {
+            background-color: var(--card-bg-color);
+            border-radius: 12px;
+            box-shadow: 0 4px 15px var(--shadow-light);
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px var(--shadow-medium);
+        }
+
+        .product-image-container {
+            width: 100%;
+            padding-top: 100%; /* 1:1 Aspect Ratio */
+            position: relative;
+            background-color: #eee;
+        }
+        
+        .product-image {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            /* Lazy Loading for speed */
+            loading: lazy; 
+        }
+
+        .product-info {
+            padding: 12px;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+            text-align: center;
+        }
+
+        .product-name {
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 10px;
+            flex-grow: 1; 
+            /* Limit text to 2 lines for consistency */
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background-color: var(--primary-color);
+            color: #ffffff;
+            text-decoration: none;
+            padding: 10px 15px;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            text-align: center;
+            transition: background-color 0.2s ease;
+            margin-top: auto; 
+            border: none;
+            cursor: pointer;
+        }
+
+        .cta-button:hover {
+            background-color: var(--primary-hover-color);
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- ==================== HEADER SECTION ==================== -->
+        <!-- ==================== HEADER SECTION ==================== -->
+    <!-- ==================== HEADER SECTION ==================== -->
+ <!-- ==================== HEADER SECTION ==================== -->
+<header class="header">
+    <!-- The corrected and working image tag -->
+    <img class="logo-image" src="https://i.imgur.com/9VATe75.jpeg" alt="The Value Scout Logo">
+    
+    <h1 class="brand-name">The Value Scout</h1>
+    <p class="description">
+        Every deal I share on my channel is right here! Find all direct links to the top-rated products on Temu and more.
+    </p>
+</header>
+
+        <!-- ==================== PRODUCT GRID SECTION ==================== -->
+        <main class="product-grid">
+
+            <!-- Template Product Card (Copy & Paste this block for each product) -->
+            <div class="product-card">
+                <div class="product-image-container">
+                    <img class="product-image" src="https://img.kwcdn.com/product/fancy/0fb036cf-d243-4fe6-b5a5-fea7805e770b.jpg?imageView2/2/w/800/q/70/format/webp" alt="Product Name 1">
+                </div>
+                <div class="product-info">
+                    <h2 class="product-name">POTS And Pans Set</h2>
+                    <a href="https://temu.to/k/peok5d3h9lt" target="_blank" class="cta-button">Get Deal</a>
+                </div>
+            </div>
+            <!-- End Template -->
+
+            <div class="product-card">
+                <div class="product-image-container">
+                    <img class="product-image" src="https://img.kwcdn.com/product/fancy/8fc9c2b9-624e-41c1-bf5e-e9428e4a1dee.jpg?imageView2/2/w/800/q/70/format/webp" alt="Product Name 2">
+                </div>
+                <div class="product-info">
+                    <h2 class="product-name">Heat-Resistant Wall Tiles</h2>
+                    <a href="https://temu.to/k/py9k7hrygpk" target="_blank" class="cta-button">Get Deal</a>
+                </div>
+            </div>
+            
+            <div class="product-card">
+                <div class="product-image-container">
+                    <img class="product-image" src="https://img.kwcdn.com/product/fancy/6d9890a9-3e34-47d8-8a82-8ba9561e63b5.jpg?imageView2/2/w/800/q/70/format/webp" alt="Product Name 3">
+                </div>
+                <div class="product-info">
+                    <h2 class="product-name">4/2pcs Motion Sensor Under Cabinet Lights</h2>
+                    <a href="https://temu.to/k/px838z7ocw0" target="_blank" class="cta-button">Get Deal</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image-container">
+                    <img class="product-image" src="https://img.kwcdn.com/product/fancy/d43e62dd-5399-41a9-8155-4d0a200cb342.jpg?imageView2/2/w/800/q/70/format/webp" alt="Product Name 4">
+                </div>
+                <div class="product-info">
+                    <h2 class="product-name">Extra Large Heavy Duty Shelving Unit</h2>
+                    <a href="https://temu.to/k/pv5kxmxeftj" target="_blank" class="cta-button">Get Deal</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image-container">
+                    <img class="product-image" src="https://img.kwcdn.com/product/fancy/9d0a1c0e-a88e-4b03-9536-c7c939be7894.jpg?imageView2/2/w/800/q/70/format/webp" alt="Product Name 5">
+                </div>
+                <div class="product-info">
+                    <h2 class="product-name">2 Sizes Airtight Food Storage</h2>
+                    <a href="https://temu.to/k/pyqsa8407kc" target="_blank" class="cta-button">Get Deal</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image-container">
+                    <img class="product-image" src="https://img.kwcdn.com/product/fancy/5d28e375-fa07-4679-a7f6-3b0c2848ff08.jpg?imageView2/2/w/800/q/70/format/webp" alt="Product Name 6">
+                </div>
+                <div class="product-info">
+                    <h2 class="product-name">36" Electric Fireplace TV Stand with LED Lights</h2>
+                    <a href="https://temu.to/k/pw5iikpa14s" target="_blank" class="cta-button">Get Deal</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image-container">
+                    <img class="product-image" src="https://img.kwcdn.com/product/fancy/9ad70038-e855-4e31-94f5-4e5529e48bf0.jpg?imageView2/2/w/800/q/70/format/webp" alt="Product Name 7">
+                </div>
+                <div class="product-info">
+                    <h2 class="product-name">2-Tier Rolling Egg Storage Box for Refrigerator</h2>
+                    <a href="https://temu.to/k/pz6g4zmyexy" target="_blank" class="cta-button">Get Deal</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image-container">
+                    <img class="product-image" src="https://img.kwcdn.com/product/fancy/19dd5e1e-383e-40ff-b73b-1d332a963898.jpg?imageView2/2/w/800/q/70/format/webp" alt="Product Name 8">
+                </div>
+                <div class="product-info">
+                    <h2 class="product-name">Electric Car Jack</h2>
+                    <a href="https://temu.to/k/pkov347v7cl" target="_blank" class="cta-button">Get Deal</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image-container">
+                    <img class="product-image" src="https://img.kwcdn.com/product/fancy/e0d9c46f-31f0-49ad-b2c0-f2fc263e65f7.jpg?imageView2/2/w/800/q/70/format/webp" alt="Product Name 9">
+                </div>
+                <div class="product-info">
+                    <h2 class="product-name">High-Capacity Ice Maker</h2>
+                    <a href="https://temu.to/k/pzxrtj6o6az" target="_blank" class="cta-button">Get Deal</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image-container">
+                    <img class="product-image" src="https://img.kwcdn.com/product/fancy/1d01e49a-c584-414a-b77e-a1b211d1bb30.jpg?imageView2/2/w/800/q/70/format/webp" alt="Product Name 10">
+                </div>
+                <div class="product-info">
+                    <h2 class="product-name">Orthopedic Human Dog Bed 71"x45"x12"</h2>
+                    <a href="https://temu.to/k/pj3zz5l2wja" target="_blank" class="cta-button">Get Deal</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image-container">
+                    <img class="product-image" src="https://img.kwcdn.com/product/fancy/69c03e21-fa98-4821-9869-190b52548b83.jpg?imageView2/2/w/800/q/70/format/webp" alt="Product Name 11">
+                </div>
+                <div class="product-info">
+                    <h2 class="product-name">6pcs Microfiber Set</h2>
+                    <a href="https://temu.to/k/pd52rn49cx8" target="_blank" class="cta-button">Get Deal</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image-container">
+                    <img class="product-image" src="https://img.kwcdn.com/product/fancy/096d6c0e-cf37-47ae-9fb8-f2bc1fdf52be.jpg?imageView2/2/w/800/q/70/format/webp" alt="Product Name 12">
+                </div>
+                <div class="product-info">
+                    <h2 class="product-name">Slim 4-Tier Rolling Cart with Handle</h2>
+                    <a href="https://temu.to/k/p838v1oph62" target="_blank" class="cta-button">Get Deal</a>
+                </div>
+            </div>
+            
+            <div class="product-card">
+                <div class="product-image-container">
+                    <img class="product-image" src="https://img.kwcdn.com/product/fancy/9aaa3642-965b-4612-aa1d-1f6713255949.jpg?imageView2/2/w/800/q/70/format/webp" alt="Product Name 13">
+                </div>
+                <div class="product-info">
+                    <h2 class="product-name">DOEL Smart Self-Cleaning Automatic Cat Litter Box with App Control</h2>
+                    <a href="https://temu.to/k/p8hl9bqjksa" target="_blank" class="cta-button">Get Deal</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image-container">
+                    <img class="product-image" src="https://img.kwcdn.com/product/fancy/e85c3fa9-0f61-4ebc-b47b-7a198ccfdb89.jpg?imageView2/2/w/800/q/70/format/webp" alt="Product Name 14">
+                </div>
+                <div class="product-info">
+                    <h2 class="product-name">High-Speed Centrifugal Juicer</h2>
+                    <a href="https://temu.to/k/p8a841g1yo0" target="_blank" class="cta-button">Get Deal</a>
+                </div>
+            </div>
+            
+            <div class="product-card">
+                <div class="product-image-container">
+                    <img class="product-image" src="https://img.kwcdn.com/product/fancy/fa112736-9154-44c6-85c2-4eee6c0a779f.jpg?imageView2/2/w/800/q/70/format/webp" alt="Product Name 15">
+                </div>
+                <div class="product-info">
+                    <h2 class="product-name">Outdoor Hardtop Gazebo</h2>
+                    <a href="https://temu.to/k/pv1qoy9qtd5" target="_blank" class="cta-button">Get Deal</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image-container">
+                    <img class="product-image" src="https://img.kwcdn.com/product/fancy/75cc5240-425f-425c-af6c-f081a22c0485.jpg?imageView2/2/w/800/q/70/format/webp" alt="Product Name 16">
+                </div>
+                <div class="product-info">
+                    <h2 class="product-name">Electric Bike</h2>
+                    <a href="https://temu.to/k/pbccnpq78yc" target="_blank" class="cta-button">Get Deal</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image-container">
+                    <img class="product-image" src="https://img.kwcdn.com/local-goods-image/20ef5f02d0/6977140f-0997-472b-9968-01789520cb3d_1300x1300.png?imageView2/2/w/800/q/70/format/webp" alt="Product Name 17">
+                </div>
+                <div class="product-info">
+                    <h2 class="product-name">128PCS Power Tool Box Set With 8V Cordless Drill</h2>
+                    <a href="https://temu.to/k/pxx18rchvmd" target="_blank" class="cta-button">Get Deal</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image-container">
+                    <img class="product-image" src="https://img.kwcdn.com/product/fancy/2459ea5c-5698-4327-880d-17f3a3b69fa7.jpg?imageView2/2/w/800/q/70/format/webp" alt="Product Name 18">
+                </div>
+                <div class="product-info">
+                    <h2 class="product-name">Upgraded Electric Pressure Washer</h2>
+                    <a href="https://temu.to/k/pcxivrcckif" target="_blank" class="cta-button">Get Deal</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image-container">
+                    <img class="product-image" src="https://img.kwcdn.com/product/fancy/e9b34d8d-973e-4c5f-87a5-0a6660321f7f.jpg?imageView2/2/w/800/q/70/format/webp" alt="Product Name 19">
+                </div>
+                <div class="product-info">
+                    <h2 class="product-name">Antique Display Cabinet</h2>
+                    <a href="https://temu.to/k/pd4vhgvdnyn" target="_blank" class="cta-button">Get Deal</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image-container">
+                    <img class="product-image" src="https://img.kwcdn.com/product/fancy/a9869a05-6887-49ee-95bc-7e7913724e13.jpg?imageView2/2/w/800/q/70/format/webp" alt="Product Name 20">
+                </div>
+                <div class="product-info">
+                    <h2 class="product-name">SYNCVIBE Rotating Bookshelf</h2>
+                    <a href="https://temu.to/k/pwqlh5dbab8" target="_blank" class="cta-button">Get Deal</a>
+                </div>
+            </div>
+            
+        </main>
+
+    </div>
+
+</body>
+</html>
